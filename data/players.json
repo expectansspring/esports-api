@@ -1,0 +1,277 @@
+[
+    {
+        "id": 1,
+        "nickname": "Yatoro",
+        "real_name": "Ilya Mulyarchuk",
+        "country": "Ukraine",
+        "age": 22,
+        "role": "Carry",
+        "team_id": 1
+    },
+    {
+        "id": 2,
+        "nickname": "Larl",
+        "real_name": "Denis Sigitov",
+        "country": "Russia",
+        "age": 23,
+        "role": "Mid",
+        "team_id": 1
+    },
+    {
+        "id": 3,
+        "nickname": "Collapse",
+        "real_name": "Magomed Khalilov",
+        "country": "Russia",
+        "age": 23,
+        "role": "Offlane",
+        "team_id": 1
+    },
+    {
+        "id": 4,
+        "nickname": "Rue",
+        "real_name": "Alexander Filin",
+        "country": "Russia",
+        "age": 22,
+        "role": "Support",
+        "team_id": 1
+    },
+    {
+        "id": 5,
+        "nickname": "Miposhka",
+        "real_name": "Yaroslav Naidenov",
+        "country": "Russia",
+        "age": 27,
+        "role": "Captain / Support",
+        "team_id": 1
+    },
+
+    {
+        "id": 6,
+        "nickname": "skiter",
+        "real_name": "Oliver Lepko",
+        "country": "Slovakia",
+        "age": 27,
+        "role": "Carry",
+        "team_id": 2
+    },
+    {
+        "id": 7,
+        "nickname": "Malr1ne",
+        "real_name": "Stanislav Potorak",
+        "country": "Russia",
+        "age": 20,
+        "role": "Mid",
+        "team_id": 2
+    },
+    {
+        "id": 8,
+        "nickname": "ATF",
+        "real_name": "Ammar Al-Assaf",
+        "country": "Jordan",
+        "age": 20,
+        "role": "Offlane",
+        "team_id": 2
+    },
+    {
+        "id": 9,
+        "nickname": "Cr1t-",
+        "real_name": "Andreas Nielsen",
+        "country": "Denmark",
+        "age": 29,
+        "role": "Support",
+        "team_id": 2
+    },
+    {
+        "id": 10,
+        "nickname": "Sneyking",
+        "real_name": "Jingjun Wu",
+        "country": "USA",
+        "age": 29,
+        "role": "Captain / Support",
+        "team_id": 2
+    },
+
+    {
+        "id": 11,
+        "nickname": "Crystallis",
+        "real_name": "Remco Arets",
+        "country": "Netherlands",
+        "age": 24,
+        "role": "Carry",
+        "team_id": 3
+    },
+    {
+        "id": 12,
+        "nickname": "bzm",
+        "real_name": "Bozhidar Bogdanov",
+        "country": "Bulgaria",
+        "age": 20,
+        "role": "Mid",
+        "team_id": 3
+    },
+    {
+        "id": 13,
+        "nickname": "33",
+        "real_name": "Neta Shapira",
+        "country": "Israel",
+        "age": 28,
+        "role": "Offlane",
+        "team_id": 3
+    },
+    {
+        "id": 14,
+        "nickname": "Saksa",
+        "real_name": "Martin Sazdov",
+        "country": "North Macedonia",
+        "age": 29,
+        "role": "Support",
+        "team_id": 3
+    },
+    {
+        "id": 15,
+        "nickname": "Whitemon",
+        "real_name": "Matthew Filemon",
+        "country": "Indonesia",
+        "age": 24,
+        "role": "Support",
+        "team_id": 3
+    },
+
+    {
+        "id": 16,
+        "nickname": "chopper",
+        "real_name": "Leonid Vishnyakov",
+        "country": "Russia",
+        "age": 28,
+        "role": "IGL",
+        "team_id": 4
+    },
+    {
+        "id": 17,
+        "nickname": "sh1ro",
+        "real_name": "Dmitry Sokolov",
+        "country": "Russia",
+        "age": 24,
+        "role": "AWPer",
+        "team_id": 4
+    },
+    {
+        "id": 18,
+        "nickname": "zont1x",
+        "real_name": "Myroslav Plakhotia",
+        "country": "Ukraine",
+        "age": 20,
+        "role": "Rifler",
+        "team_id": 4
+    },
+    {
+        "id": 19,
+        "nickname": "magixx",
+        "real_name": "Boris Vorobyev",
+        "country": "Russia",
+        "age": 22,
+        "role": "Rifler",
+        "team_id": 4
+    },
+    {
+        "id": 20,
+        "nickname": "donk",
+        "real_name": "Danil Kryshkovets",
+        "country": "Russia",
+        "age": 18,
+        "role": "Star Rifler",
+        "team_id": 4
+    },
+
+    {
+        "id": 21,
+        "nickname": "yuurih",
+        "real_name": "Yuri Santos",
+        "country": "Brazil",
+        "age": 25,
+        "role": "Rifler",
+        "team_id": 5
+    },
+    {
+        "id": 22,
+        "nickname": "KSCERATO",
+        "real_name": "Kaike Cerato",
+        "country": "Brazil",
+        "age": 25,
+        "role": "Rifler",
+        "team_id": 5
+    },
+    {
+        "id": 23,
+        "nickname": "molodoy",
+        "real_name": "Danil Golubenko",
+        "country": "Kazakhstan",
+        "age": 21,
+        "role": "AWPer",
+        "team_id": 5
+    },
+    {
+        "id": 24,
+        "nickname": "YEKINDAR",
+        "real_name": "Mareks Galinskis",
+        "country": "Latvia",
+        "age": 25,
+        "role": "Entry Fragger",
+        "team_id": 5
+    },
+    {
+        "id": 25,
+        "nickname": "FalleN",
+        "real_name": "Gabriel Toledo",
+        "country": "Brazil",
+        "age": 34,
+        "role": "IGL",
+        "team_id": 5
+    },
+
+    {
+        "id": 26,
+        "nickname": "ZywOo",
+        "real_name": "Mathieu Herbaut",
+        "country": "France",
+        "age": 25,
+        "role": "AWPer",
+        "team_id": 6
+    },
+    {
+        "id": 27,
+        "nickname": "ropz",
+        "real_name": "Robin Kool",
+        "country": "Estonia",
+        "age": 26,
+        "role": "Rifler",
+        "team_id": 6
+    },
+    {
+        "id": 28,
+        "nickname": "flameZ",
+        "real_name": "Shahar Shushan",
+        "country": "Israel",
+        "age": 22,
+        "role": "Entry Fragger",
+        "team_id": 6
+    },
+    {
+        "id": 29,
+        "nickname": "mezii",
+        "real_name": "William Merriman",
+        "country": "United Kingdom",
+        "age": 27,
+        "role": "Rifler",
+        "team_id": 6
+    },
+    {
+        "id": 30,
+        "nickname": "apEX",
+        "real_name": "Dan Madesclaire",
+        "country": "France",
+        "age": 33,
+        "role": "IGL",
+        "team_id": 6
+    }
+]

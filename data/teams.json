@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Team Spirit",
+        "game": "dota2"
+    },
+    {
+        "id": 2,
+        "name": "Team Falcons",
+        "game": "dota2"
+    },
+    {
+        "id": 3,
+        "name": "Tundra Esports",
+        "game": "dota2"
+    },
+    {
+        "id": 4,
+        "name": "Team Spirit",
+        "game": "cs2"
+    },
+    {
+        "id": 5,
+        "name": "FURIA",
+        "game": "cs2"
+    },
+    {
+        "id": 6,
+        "name": "Team Vitality",
+        "game": "cs2"
+    }
+]

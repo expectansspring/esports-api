@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ game_name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>{{ game_name }}</h1>
+
+<ul>
+{% for team in teams %}
+    <li>
+        <a href="/{{ team.game }}/team/{{ team.id }}">
+            {{ team.name }}
+        </a>
+    </li>
+{% endfor %}
+</ul>
+
+<a href="/">На главную</a>
+
+</body>
+</html>
